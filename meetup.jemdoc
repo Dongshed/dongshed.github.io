@@ -1,4 +1,4 @@
-# jemdoc: menu{MEETUP_MENU}{meetup.html}, addcss{meetup.css?v=20261202-2}
+# jemdoc: menu{MEETUP_MENU}{meetup.html}, addcss{meetup.css?v=20261202-3}
 = Foundational AI Meetup@UTK
 
 == About the Meetup
@@ -15,10 +15,10 @@ The meetup welcomes research spanning AI foundations and learning, AI for scienc
 - *Calendar:* [assets/foundational-ai-meetup-fall-2026.ics Download the Fall 2026 calendar (.ics)]
 - *Format:* Each one-hour session features either one 45-minute talk followed by 15 minutes of questions and discussion, or two 20-minute talks, each followed by 10 minutes of questions and discussion.
 
-{{<span id="fall-2026"></span>}}
-== Fall 2026
 ~~~
 {}{raw}
+<h2 id="spring-2027">Spring 2027</h2>
+<h2 id="fall-2026">Fall 2026</h2>
 <ol id="meetup-schedule" role="list" aria-label="Fall 2026 speakers and talks">
 <li class="meetup-session">
   <p class="session-date"><time datetime="2026-10-12">Oct 12</time></p>
