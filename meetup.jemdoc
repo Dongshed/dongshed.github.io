@@ -1,4 +1,4 @@
-# jemdoc: menu{MEETUP_MENU}{meetup.html}, addcss{meetup.css?v=20261202-1}
+# jemdoc: menu{MEETUP_MENU}{meetup.html}, addcss{meetup.css?v=20261202-2}
 = Foundational AI Meetup@UTK
 
 == About the Meetup
@@ -18,17 +18,94 @@ The meetup welcomes research spanning AI foundations and learning, AI for scienc
 {{<span id="fall-2026"></span>}}
 == Fall 2026
 ~~~
-{}{table}{meetup-schedule}
-*Date* | *Presenter* | *Topic or Paper* | *Host* ||
-Oct 12 | [https://lnnx2006.github.io/ Fei Liu] | From Real to Sim: Multiscale and Multiresolution Digital Twins for Surgical Robotics | Dongsheng Ding
-Oct 19 | [https://yihuang314.github.io/ Yi Huang] | Hardware-Software Co-Design for Efficient AI Systems | Dongsheng Ding
-Oct 26 | [https://homes.luddy.indiana.edu/ztiganj/ Zoran Tiganj] | Understanding and Improving AI Models Using Insights and Tools from Cognitive Science | Dongsheng Ding
-Nov 02 | [https://mowry.xyz/ Jackson Mowry] | Accelerating Training and Inference of Spiking Neural Networks | Dongsheng Ding
-Nov 09{{<br /><span class="schedule-note">4:30 pm - 5:30 pm</span>}} | [https://sohamdas-dev.github.io/ Soham Das] | The Lagrangian Method for Solving Constrained Dynamic Games | Dongsheng Ding
-Nov 16 | [https://jucaleb4.github.io/ Caleb Ju] | Simpler Reinforcement Learning for Better LLM Training | Dongsheng Ding
- | [https://tickle.utk.edu/ise/faculty/samuel-olatunji/ Samuel Olatunji] | From Foundation Models to Assistive Robots: Enabling Independent Living for Older Adults with Vision Impairment | Dongsheng Ding
-Nov 23 | [https://vogiatzis.utk.edu Konstantinos D. Vogiatzis] | Learning Molecular Physics: from Interatomic to Interelectronic Interactions | Dongsheng Ding
-Nov 30 | [https://scholar.google.com/citations?hl=en&user=ZpnYP7gAAAAJ&view_op=list_works&sortby=pubdate Bipin Tiwari] | Flow Matching for Reliable Non-Intrusive Reduced-Order Modeling of MHD Flows | Dongsheng Ding
+{}{raw}
+<ol id="meetup-schedule" role="list" aria-label="Fall 2026 speakers and talks">
+<li class="meetup-session">
+  <p class="session-date"><time datetime="2026-10-12">Oct 12</time></p>
+  <div class="session-talks">
+    <div class="meetup-talk">
+      <h3 class="meetup-speaker"><a href="https://lnnx2006.github.io/">Fei Liu</a></h3>
+      <p class="talk-title">From Real to Sim: Multiscale and Multiresolution Digital Twins for Surgical Robotics</p>
+      <p class="talk-host">Host: Dongsheng Ding</p>
+    </div>
+  </div>
+</li>
+<li class="meetup-session">
+  <p class="session-date"><time datetime="2026-10-19">Oct 19</time></p>
+  <div class="session-talks">
+    <div class="meetup-talk">
+      <h3 class="meetup-speaker"><a href="https://yihuang314.github.io/">Yi Huang</a></h3>
+      <p class="talk-title">Hardware-Software Co-Design for Efficient AI Systems</p>
+      <p class="talk-host">Host: Dongsheng Ding</p>
+    </div>
+  </div>
+</li>
+<li class="meetup-session">
+  <p class="session-date"><time datetime="2026-10-26">Oct 26</time></p>
+  <div class="session-talks">
+    <div class="meetup-talk">
+      <h3 class="meetup-speaker"><a href="https://homes.luddy.indiana.edu/ztiganj/">Zoran Tiganj</a></h3>
+      <p class="talk-title">Understanding and Improving AI Models Using Insights and Tools from Cognitive Science</p>
+      <p class="talk-host">Host: Dongsheng Ding</p>
+    </div>
+  </div>
+</li>
+<li class="meetup-session">
+  <p class="session-date"><time datetime="2026-11-02">Nov 02</time></p>
+  <div class="session-talks">
+    <div class="meetup-talk">
+      <h3 class="meetup-speaker"><a href="https://mowry.xyz/">Jackson Mowry</a></h3>
+      <p class="talk-title">Accelerating Training and Inference of Spiking Neural Networks</p>
+      <p class="talk-host">Host: Dongsheng Ding</p>
+    </div>
+  </div>
+</li>
+<li class="meetup-session">
+  <p class="session-date"><time datetime="2026-11-09">Nov 09</time><span class="schedule-note">4:30 pm - 5:30 pm</span></p>
+  <div class="session-talks">
+    <div class="meetup-talk">
+      <h3 class="meetup-speaker"><a href="https://sohamdas-dev.github.io/">Soham Das</a></h3>
+      <p class="talk-title">The Lagrangian Method for Solving Constrained Dynamic Games</p>
+      <p class="talk-host">Host: Dongsheng Ding</p>
+    </div>
+  </div>
+</li>
+<li class="meetup-session">
+  <p class="session-date"><time datetime="2026-11-16">Nov 16</time></p>
+  <div class="session-talks">
+    <div class="meetup-talk">
+      <h3 class="meetup-speaker"><a href="https://jucaleb4.github.io/">Caleb Ju</a></h3>
+      <p class="talk-title">Simpler Reinforcement Learning for Better LLM Training</p>
+      <p class="talk-host">Host: Dongsheng Ding</p>
+    </div>
+    <div class="meetup-talk">
+      <h3 class="meetup-speaker"><a href="https://tickle.utk.edu/ise/faculty/samuel-olatunji/">Samuel Olatunji</a></h3>
+      <p class="talk-title">From Foundation Models to Assistive Robots: Enabling Independent Living for Older Adults with Vision Impairment</p>
+      <p class="talk-host">Host: Dongsheng Ding</p>
+    </div>
+  </div>
+</li>
+<li class="meetup-session">
+  <p class="session-date"><time datetime="2026-11-23">Nov 23</time></p>
+  <div class="session-talks">
+    <div class="meetup-talk">
+      <h3 class="meetup-speaker"><a href="https://vogiatzis.utk.edu">Konstantinos D. Vogiatzis</a></h3>
+      <p class="talk-title">Learning Molecular Physics: from Interatomic to Interelectronic Interactions</p>
+      <p class="talk-host">Host: Dongsheng Ding</p>
+    </div>
+  </div>
+</li>
+<li class="meetup-session">
+  <p class="session-date"><time datetime="2026-11-30">Nov 30</time></p>
+  <div class="session-talks">
+    <div class="meetup-talk">
+      <h3 class="meetup-speaker"><a href="https://scholar.google.com/citations?hl=en&amp;user=ZpnYP7gAAAAJ&amp;view_op=list_works&amp;sortby=pubdate">Bipin Tiwari</a></h3>
+      <p class="talk-title">Flow Matching for Reliable Non-Intrusive Reduced-Order Modeling of MHD Flows</p>
+      <p class="talk-host">Host: Dongsheng Ding</p>
+    </div>
+  </div>
+</li>
+</ol>
 ~~~
 
 == Organizers
