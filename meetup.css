@@ -2,9 +2,12 @@
 
 table#tlayout {
     border-spacing: 0;
+    width: 100%;
+    table-layout: fixed;
 }
 
 #layout-menu {
+    width: 119px;
     min-width: 119px;
     padding: 6px 8px 12px;
     border-color: #d6d2ca;
@@ -43,8 +46,13 @@ table#tlayout {
 }
 
 #layout-content {
-    max-width: 900px;
+    max-width: none;
     padding-left: 2em;
+}
+
+#layout-content > p,
+#layout-content > ul {
+    max-width: 900px;
 }
 
 h1, h2, h3 {
@@ -52,7 +60,17 @@ h1, h2, h3 {
 }
 
 #meetup-schedule {
-    width: 100%;
+    display: block;
+    width: max-content;
+    max-width: 100%;
+    overflow-x: auto;
+    font-size: 0.95em;
+}
+
+#meetup-schedule td.c2,
+#meetup-schedule td.c3,
+#meetup-schedule td.c4 {
+    white-space: nowrap;
 }
 
 #meetup-schedule td.c1 {
