@@ -51,11 +51,6 @@ table#tlayout {
     padding-left: 2em;
 }
 
-#layout-content > p,
-#layout-content > ul {
-    max-width: 900px;
-}
-
 h1, h2, h3 {
     color: #c44800;
 }
