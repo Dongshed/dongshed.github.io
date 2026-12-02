@@ -60,13 +60,13 @@ h1, h2, h3 {
     color: #c44800;
 }
 
-#meetup-schedule {
+.meetup-schedule {
     margin: 0;
     padding: 0;
     list-style: none;
 }
 
-#meetup-schedule .meetup-session {
+.meetup-schedule .meetup-session {
     display: grid;
     grid-template-columns: 7.5em minmax(0, 1fr);
     gap: 1.5em;
@@ -74,22 +74,22 @@ h1, h2, h3 {
     border-top: 1px solid #ddd;
 }
 
-#meetup-schedule .meetup-session:last-child {
+.meetup-schedule .meetup-session:last-child {
     border-bottom: 1px solid #ddd;
 }
 
-#meetup-schedule .session-date {
+.meetup-schedule .session-date {
     margin: 0;
     color: #000;
     font-weight: bold;
     line-height: 1.4;
 }
 
-#meetup-schedule .session-date time {
+.meetup-schedule .session-date time {
     white-space: nowrap;
 }
 
-#meetup-schedule .schedule-note {
+.meetup-schedule .schedule-note {
     display: block;
     margin-top: 0.25em;
     color: #555;
@@ -98,7 +98,7 @@ h1, h2, h3 {
     white-space: nowrap;
 }
 
-#meetup-schedule h3.meetup-speaker {
+#layout-content .meetup-schedule h3.meetup-speaker {
     margin: 0;
     padding: 0;
     border: 0;
@@ -106,19 +106,19 @@ h1, h2, h3 {
     line-height: 1.4;
 }
 
-#meetup-schedule .talk-title {
+.meetup-schedule .talk-title {
     margin: 0.3em 0 0;
     line-height: 1.45;
 }
 
-#meetup-schedule .talk-host {
+.meetup-schedule .talk-host {
     margin: 0.35em 0 0;
     color: #555;
     font-size: 0.9em;
     line-height: 1.4;
 }
 
-#meetup-schedule .meetup-talk + .meetup-talk {
+.meetup-schedule .meetup-talk + .meetup-talk {
     margin-top: 1em;
     padding-top: 1em;
     border-top: 1px solid #eee;
@@ -144,12 +144,12 @@ h1, h2, h3 {
 }
 
 @media (max-width: 620px) {
-    #meetup-schedule .meetup-session {
+    .meetup-schedule .meetup-session {
         grid-template-columns: minmax(0, 1fr);
         gap: 0.5em;
     }
 
-    #meetup-schedule .schedule-note {
+    .meetup-schedule .schedule-note {
         display: inline;
         margin-left: 0.6em;
     }
