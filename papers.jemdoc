@@ -22,7 +22,7 @@ Note: [https://arxiv.org/abs/2605.07114v1 arXiv:2605.07114v1]; under review.
 
 - [papers/26dingconvergence.pdf Convergence of natural policy gradient primal-dual methods for constrained convex MDPs] \n
 Dongsheng Ding \n
-65th IEEE Conference on Decision and Control, 2026. \n
+/65th IEEE Conference on Decision and Control/, 2026. \n
 Note: [talks/2026_CDC.pdf slides].
 
 - [papers/26khalafiunlearning.pdf Unlearning in diffusion models: A unified framework with KL divergence and likelihood constraints]\n
