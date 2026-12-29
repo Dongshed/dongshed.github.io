@@ -4,10 +4,6 @@
 
 == Preprints 
 
-- Last-iterate convergence of Arrow–Hurwicz policy optimization for constrained linear-quadratic regulation, 2026 \n
-Dongsheng Ding \n
-Note: under review.
-
 - [https://arxiv.org/abs/2611.07561 Provable zeroth-order safe exploration for reinforcement learning from human feedback] \n
 Weiqin Chen, Xinmeng Huang, Dongsheng Ding, Santiago Paternain \n
 Note: [https://arxiv.org/abs/2611.07561 arXiv:2611.07561]; under review.
@@ -19,6 +15,10 @@ Note: \*equal contribution; [https://arxiv.org/abs/2610.14307 arXiv:2610.14307];
 - [https://arxiv.org/abs/2605.07114v1 Where to spend rollouts: Hit-utility optimal rollout allocation for group-based RLVR] \n
 Tao Wang, Shuo Li, Yan Sun, Dongsheng Ding, Edgar Dobriban \n
 Note: [https://arxiv.org/abs/2605.07114v1 arXiv:2605.07114v1]; under review. 
+
+- Last-iterate convergence of Arrow–Hurwicz policy optimization for constrained linear-quadratic regulation, 2026 \n
+Dongsheng Ding \n
+Note: under review.
 
 == Refereed Papers
 
